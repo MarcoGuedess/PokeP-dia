@@ -1,0 +1,391 @@
+/* CSS da Página Sobre - Tema Pokémon */
+
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2a1e12;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Container principal */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* Título principal */
+.titulo-login {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffcf66;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgba(255, 207, 102, 0.3);
+    }
+    to {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 207, 102, 0.6);
+    }
+}
+
+/* Subtítulo */
+.dashboard-container > p {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #ffcf66;
+    font-style: italic;
+}
+
+/* Grid principal */
+.dashboard-container > div[style*="grid-template-columns"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Seção de informações principais */
+.info-principal {
+    background: linear-gradient(145deg, #2d2d44 0%, #1e1e30 100%);
+    padding: 30px;
+    color: yellow;
+    border-radius: 20px;
+    border: 2px solid #ffcf66;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.info-principal:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(255, 207, 102, 0.2);
+}
+
+.info-principal h2 {
+    color: #ffcf66;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ffcf66;
+    padding-bottom: 10px;
+}
+
+/* Informações pessoais */
+.info-principal > div[style*="textAlign"] > div {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: rgba(255, 207, 102, 0.1);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.info-principal > div[style*="textAlign"] > div:hover {
+    background: rgba(255, 207, 102, 0.2);
+    transform: translateX(5px);
+}
+
+/* Seção de skills */
+.pokemon-result {
+    background: linear-gradient(145deg, #2d2d44 0%, #1e1e30 100%);
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #ffcf66;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.pokemon-result:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(255, 207, 102, 0.2);
+}
+
+.pokemon-result h3 {
+    color: #ffcf66;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ffcf66;
+    padding-bottom: 10px;
+}
+
+/* Botões de skills */
+.btn {
+    background: linear-gradient(145deg, #ffcf66 0%, #f0b83a 100%);
+    color: #2a1e12;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 207, 102, 0.3);
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn:hover {
+    background: linear-gradient(145deg, #f0b83a 0%, #ffcf66 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 207, 102, 0.4);
+}
+
+.btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 10px rgba(255, 207, 102, 0.3);
+}
+
+/* Formulário de contato */
+.form-box {
+    background: linear-gradient(145deg, #ffcf66 0%, #f0b83a 100%);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    color: #2a1e12;
+}
+
+.form-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(255, 207, 102, 0.3);
+}
+
+.form-box h2 {
+    color: #2a1e12;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+/* Grupos do formulário */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-text {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #2a1e12;
+    font-size: 1rem;
+}
+
+/* Campos do formulário */
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #d7b97f;
+    border-radius: 10px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #2a1e12;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #2a1e12;
+    box-shadow: 0 0 15px rgba(42, 30, 18, 0.3);
+    background: rgba(255, 255, 255, 1);
+}
+
+.form-control::placeholder {
+    color: #8b7355;
+    font-style: italic;
+}
+
+/* Textarea específico */
+textarea.form-control {
+    resize: vertical;
+    min-height: 120px;
+    font-family: inherit;
+}
+
+/* Footer customizado */
+.custom-footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 207, 102, 0.1);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 207, 102, 0.3);
+}
+
+.custom-footer p {
+    color: #ffcf66;
+    font-style: italic;
+    font-size: 1rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .dashboard-container {
+        margin: 10px;
+        padding: 20px 15px;
+    }
+    
+    .dashboard-container > div[style*="grid-template-columns"] {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .titulo-login {
+        font-size: 1.8rem !important;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .info-principal,
+    .pokemon-result,
+    .form-box {
+        padding: 20px;
+    }
+    
+    .info-principal h2,
+    .pokemon-result h3,
+    .form-box h2 {
+        font-size: 1.4rem;
+    }
+    
+    .pokemon-result > div[style*="grid-template-columns"] {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+    }
+    
+    .btn {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-container {
+        padding: 15px 10px;
+    }
+    
+    .titulo-login {
+        font-size: 1.5rem !important;
+    }
+    
+    .info-principal,
+    .pokemon-result,
+    .form-box {
+        padding: 15px;
+    }
+    
+    .pokemon-result > div[style*="grid-template-columns"] {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .info-principal > div[style*="textAlign"] > div {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+    
+    .info-principal > div[style*="textAlign"] > div > span {
+        margin-bottom: 5px;
+    }
+}
+
+/* Animações adicionais */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.info-principal,
+.pokemon-result,
+.form-box {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.info-principal {
+    animation-delay: 0.1s;
+}
+
+.pokemon-result {
+    animation-delay: 0.2s;
+}
+
+.form-box {
+    animation-delay: 0.3s;
+}
+
+/* Melhorias visuais */
+.dashboard-container > div[style*="background: linear-gradient(135deg, #ef4444"] {
+    background: linear-gradient(135deg, #ef4444 0%, #f59e0b 100%) !important;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.dashboard-container > div[style*="background: linear-gradient(135deg, #ef4444"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 35px rgba(255, 215, 0, 0.5);
+}
+
+/* Quote destacada */
+.info-principal > div[style*="backgroundColor: #ffcf66"] {
+    background: linear-gradient(145deg, #ffcf66 0%, #f0b83a 100%) !important;
+    box-shadow: 0 5px 15px rgba(255, 207, 102, 0.3);
+    border: 2px solid rgba(42, 30, 18, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-principal > div[style*="backgroundColor: #ffcf66"]:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(255, 207, 102, 0.4);
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #ffcf66, #f0b83a);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #f0b83a, #ffcf66);
+}

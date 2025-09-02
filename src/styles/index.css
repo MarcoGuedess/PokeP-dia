@@ -1,0 +1,210 @@
+/* --- RESET GERAL --- */
+body, #root, .App {
+  background-color: #2a1e12 !important;
+}
+html, body {
+  background-color: #2a1e12;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, monospace;
+  color: #fff2cc;
+}
+
+/* --- FUNDO LOGIN COM IMAGEM POKÉMON --- */
+.login-background {
+  background-image: url('./fundo.png'); /* Substitua pelo caminho da sua imagem */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 0;
+}
+
+/* Overlay opcional para melhorar contraste */
+.login-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(42, 30, 18, 0.4); /* Sobreposição semi-transparente */
+  z-index: 1;
+}
+
+/* --- NAVBAR MINIMALISTA --- */
+.custom-navbar {
+  background-color: #3b2f2f;
+  padding: 15px 40px;
+  border-bottom: 2px solid #5a3d1e;
+  border-radius: 0 0 20px 20px;
+}
+
+.custom-navbar .navbar-title {
+  color: #ffcf66;
+  font-weight: bold;
+  font-size: 1.7rem;
+  text-shadow: 1px 1px #000;
+}
+
+.custom-navbar .nav-link {
+  color: #fff2cc !important;
+  font-weight: 500;
+  margin-left: 20px;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffcf66 !important;
+}
+
+/* --- FOOTER REESTILIZADO --- */
+.custom-footer {
+  background-color: #3b2f2f;
+  color: #fff2cc;
+  margin-top: 50px;
+  padding: 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.footer-link {
+  color: #ffcf66;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* --- TÍTULOS E TEXTOS --- */
+.titulo-login {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff2cc;
+  margin-bottom: 1rem;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Sombra para melhor legibilidade */
+}
+
+.form-text {
+  color: #2a1e12;
+  font-weight: bold;
+}
+
+/* --- FORMULÁRIO / INPUTS --- */
+.form-box {
+  background-color: #d7b97f !important;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-control {
+  background-color: #fff2cc !important;
+  border-radius: 15px !important;
+  border: 1px solid #5a3d1e !important;
+  padding: 10px;
+  color: #2a1e12;
+  font-weight: 500;
+}
+
+/* --- BOTÕES --- */
+.btn {
+  background-color: #ffcf66 !important;
+  color: #2a1e12 !important;
+  border-radius: 12px !important;
+  padding: 8px 20px;
+  font-weight: bold;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #f7b733 !important;
+  color: #fff !important;
+}
+
+/* --- OUTROS (se usar Accordion, Card, etc) --- */
+.card {
+  background-color: #5a3d1e !important;
+  border-radius: 15px !important;
+}
+
+.accordion-button {
+  background-color: #84592b !important;
+  color: #fff !important;
+  border: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #3a2a15 !important;
+  color: white !important;
+}
+
+.accordion-body {
+  background-color: #302c2c;
+  color: #fff2cc;
+}
+
+/* --- CONTAINER DE LOGIN (CAIXA) - ATUALIZADO PARA FUNCIONAR COM BACKGROUND --- */
+.login-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: rgba(59, 47, 47, 0.95); /* Semi-transparente para ver o fundo */
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  position: relative;
+  z-index: 10; /* Para ficar acima do overlay */
+  backdrop-filter: blur(5px); /* Efeito de desfoque no fundo */
+  border: 1px solid rgba(255, 207, 102, 0.2);
+}
+
+.senha-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+/* --- RESPONSIVIDADE PARA O BACKGROUND --- */
+@media (max-width: 768px) {
+  .login-background {
+    background-attachment: scroll; /* Para dispositivos móveis */
+    position: absolute;
+    min-height: 100vh;
+  }
+  
+  .login-container {
+    margin: 20px;
+    max-width: none;
+  }
+}
+
+/* --- GARANTIR QUE OUTROS ELEMENTOS NÃO INTERFIRAM --- */
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow-x: hidden;
+}
