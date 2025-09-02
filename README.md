@@ -40,7 +40,6 @@ O PokePédia é uma aplicação web desenvolvida em React que permite aos usuár
 1. Clone o repositório:
 ```bash
 git clone https://gitlab.com/alunos-dfe/grupo-3-enciclopedia-pokemon.git
-cd grupo-3-enciclopedia-pokemon
 ```
 
 2. Instale as dependências:
